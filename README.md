@@ -1,4 +1,25 @@
-# Gated Multimodal Deep Learning for Restaurant Rating Prediction
+# <p align="center">Gated Multimodal Deep Learning for Restaurant Rating Prediction</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white">
+  <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white">
+  <img src="https://img.shields.io/badge/Deep_Learning-673AB7?style=flat-square">
+  <img src="https://img.shields.io/badge/Multimodal_Learning-00897B?style=flat-square">
+  <img src="https://img.shields.io/badge/Gated_Fusion-168579?style=flat-square">
+  <img src="https://img.shields.io/badge/BERT-E6A500?style=flat-square">
+  <img src="https://img.shields.io/badge/ResNet--50-7952B3?style=flat-square">
+  <img src="https://img.shields.io/badge/Graph_Neural_Networks-34495E?style=flat-square">
+  <img src="https://img.shields.io/badge/GCN-486581?style=flat-square">
+  <img src="https://img.shields.io/badge/NLP-006699?style=flat-square">
+  <img src="https://img.shields.io/badge/Computer_Vision-5C3EE8?style=flat-square">
+  <img src="https://img.shields.io/badge/Hugging_Face-C99A00?style=flat-square&logo=huggingface&logoColor=white">
+  <img src="https://img.shields.io/badge/PyTorch_Geometric-EE4C2C?style=flat-square&logo=pytorch&logoColor=white">
+  <img src="https://img.shields.io/badge/Scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white">
+  <img src="https://img.shields.io/badge/Optuna-189FDD?style=flat-square">
+  <img src="https://img.shields.io/badge/CUDA-76B900?style=flat-square&logo=nvidia&logoColor=white">
+  <img src="https://img.shields.io/badge/Representation_Learning-00796B?style=flat-square">
+  <img src="https://img.shields.io/badge/Model_Interpretability-2C3E50?style=flat-square">
+</p>
 
 **Author:** Rizwan Ahasan Pathan  
 **Affiliation:** M.S. in Applied Data Science, University of Southern California (USC)  
